@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-	8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Route – A Journey of Flavours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <!-- Logo Header -->
+<div class="logo-header">
+    <img src="logo.png" alt="Spice Route Logo">
+</div>
+<!-- Navigation Menu -->
+<nav class="navbar">
+    <ul>
+        <li><a href="#about">🏠 Home</a></li>
+        <li><a href="#menu">🍽Menu</a></li>
+        <li><a href="#about">ℹ️About</a></li>
+        <li><a href="#contact">✉️Contact</a></li>
+    </ul>
+</nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="showcase">
+	<div class = "hero-content">
+          <h1>Welcome to Spice Route</h1>
+          <p>Embark on a journey through the rich world of Indian spices fused with global flavors.</p>
+	</div>
+    </section>
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+
+        <h3>Vegetarian</h3>
+        <div class="menu-grid">
+            <div class="menu-item" onclick="addToOrder('Tandoori Paneer Tacos', 250)">
+                <img src="images/tandoori-paneer.jpg" alt="Tandoori Paneer Tacos">
+                <p><strong>Tandoori Paneer Tacos</strong> – Soft tortillas filled with smoky paneer & mint yogurt. ₹250</p>
+            </div>
+            <div class="menu-item" onclick="addToOrder('Biryani Paella', 350)">
+                <img src="images/biryani-paella.jpg" alt="Biryani Paella">
+                <p><strong>Biryani Paella</strong> – A fusion of Spanish Paella & Indian Biryani. ₹350</p>
+            </div>
+	    <div class="menu-item" onclick="addToOrder('Malai Kofta Ravioli', 450)">
+                <img src="images/biryani-paella.jpg" alt="Malai Kofta Ravioli">
+                <p><strong>Malai Kofta Ravioli</strong> – Soft paneer & potato dumplings served in a creamy saffron tomato sauce. ₹450</p>
+            </div>
+        </div>
+
+        <h3>Non-Vegetarian</h3>
+        <div class="menu-grid">
+            <div class="menu-item" onclick="addToOrder('Butter Chicken Bao', 300)">
+                <img src="images/butter-chicken-bao.jpg" alt="Butter Chicken Bao">
+                <p><strong>Butter Chicken Bao</strong> – Steamed bao with creamy butter chicken. ₹300</p>
+            </div>
+            <div class="menu-item" onclick="addToOrder('Malabar Butter Lobster', 600)">
+                <img src="images/malabar-lobster.jpg" alt="Malabar Butter Lobster">
+                <p><strong>Malabar Butter Lobster</strong> – Fresh lobster in spiced coconut butter sauce. ₹600</p>
+            </div>
+            <div class="menu-item" onclick="addToOrder('Truffle Butter Chicken Risotto', 550)">
+                <img src="images/malabar-lobster.jpg" alt="Truffle Butter Chicken Risotto">
+                <p><strong>Truffle Butter Chicken Risotto</strong> –  Creamy risotto infused with truffle oil, topped with classic butter. ₹550</p>
+            </div>
+        </div>
+
+<h3>Desserts</h3>
+<div class="menu-grid">
+    <div class="menu-item" onclick="addToOrder('Gulab Jamun Cheesecake', 300)">
+        <img src="images/gulab-jamun-cheesecake.jpg" alt="Gulab Jamun Cheesecake">
+        <p><strong>Gulab Jamun Cheesecake</strong> – New York-style cheesecake infused with cardamom, topped with gulab jamun syrup. ₹300</p>
+    </div>
+    <div class="menu-item" onclick="addToOrder('Chai Tiramisu', 280)">
+        <img src="images/chai-tiramisu.jpg" alt="Chai Tiramisu">
+        <p><strong>Chai Tiramisu</strong> – Classic tiramisu made with masala chai instead of coffee. ₹280</p>
+    </div>
+    <div class="menu-item" onclick="addToOrder('Rasmalai Tres Leches', 320)">
+        <img src="images/rasmalai-tres-leches.jpg" alt="Rasmalai Tres Leches">
+        <p><strong>Rasmalai Tres Leches</strong> – A fusion of Bengali rasmalai and Latin American tres leches cake. ₹320</p>
+    </div>
+</div>
+
+<h3>Drinks & Cocktails</h3>
+<div class="menu-grid">
+    <div class="menu-item" onclick="addToOrder('Turmeric Latte Martini', 350)">
+        <img src="images/turmeric-martini.jpg" alt="Turmeric Latte Martini">
+        <p><strong>Turmeric Latte Martini</strong> – A cocktail blending turmeric, vanilla vodka, and coconut milk. ₹350</p>
+    </div>
+    <div class="menu-item" onclick="addToOrder('Masala Whiskey Sour', 400)">
+        <img src="images/masala-whiskey.jpg" alt="Masala Whiskey Sour">
+        <p><strong>Masala Whiskey Sour</strong> – Classic whiskey sour infused with garam masala bitters. ₹400</p>
+    </div>
+    <div class="menu-item" onclick="addToOrder('Mango Lassi Mojito', 320)">
+        <img src="images/mango-lassi-mojito.jpg" alt="Mango Lassi Mojito">
+        <p><strong>Mango Lassi Mojito</strong> – A refreshing twist on a mojito with mango lassi flavors. ₹320</p>
+    </div>
+</div>
+
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <h2>Order Online</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="phone" placeholder="Phone Number" required>
+            <textarea id="address" placeholder="Delivery Address" required></textarea>
+            <h3>Selected Items:</h3>
+            <ul id="orderList"></ul>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservations" class="reservation-section">
+        <h2>Reserve a Table</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+            
+            <label>Email:</label>
+            <input type="email" required>
+            
+            <label>Date & Time:</label>
+            <input type="datetime-local" required>
+            
+            <label>Guests:</label>
+            <input type="number" min="1" required>
+            
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>📍 123 Spice Street, Culinary City, FL 45678</p>
+        <p>📞 +123 456 7890</p>
+        <p>📩 info@spiceroute.com</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Spice Route. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        let orderItems = [];
+
+        function addToOrder(item, price) {
+            orderItems.push({ name: item, price: price });
+            updateOrderList();
+        }
+
+        function updateOrderList() {
+            const list = document.getElementById("orderList");
+            list.innerHTML = "";
+            orderItems.forEach(item => {
+                let li = document.createElement("li");
+                li.innerText = `${item.name} - ₹${item.price}`;
+                list.appendChild(li);
+            });
+        }
+    </script>
+</body>
+</html>

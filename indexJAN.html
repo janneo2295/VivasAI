@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-	8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Route – A Journey of Flavours</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <!-- Logo Header -->
+<div class="logo-header">
+    <img src="logo.png" alt="Spice Route Logo">
+</div>
+<!-- Navigation Menu -->
+<nav class="navbar">
+    <ul>
+        <li><a href="#about">❀Home</a></li>
+        <li><a href="#menu">❀Menu</a></li>
+        <li><a href="#about">❀About</a></li>
+        <li><a href="#contact">❀Contact</a></li>
+    </ul>
+</nav>
+<section id="about" class="showcase">
+        <div class="hero-content">
+            <h1>Welcome to Spice Route</h1>
+            <p>Embark on a journey through the rich world of Indian spices fused with global flavors.</p>
+        </div>
+    </section>
+    <section id="menu" class="menu-section">
+        <b><h2>Our Menu</h2></b>
+
+        <h3>Vegetarian</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="images/tandoori-paneer.jpg" alt="Tandoori Paneer Tacos">
+                <p><strong>Tandoori Paneer Tacos</strong> – Soft tortillas filled with smoky paneer & mint yogurt. ₹250</p>
+                <input type="number" id="paneerQty" min="1" value="1">
+                <button onclick="addToPlate('Tandoori Paneer Tacos', 250, 'paneerQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/biryani-paella.jpg" alt="Biryani Paella">
+                <p><strong>Biryani Paella</strong> – A fusion of Spanish Paella & Indian Biryani. ₹350</p>
+                <input type="number" id="biryaniPaellaQty" min="1" value="1">
+                <button onclick="addToPlate('Biryani Paella', 350, 'biryaniPaellaQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/biryani-paella.jpg" alt="Malai Kofta Ravioli">
+                <p><strong>Malai Kofta Ravioli</strong> – Soft paneer & potato dumplings served in a creamy saffron tomato sauce. ₹450</p>
+                <input type="number" id="malaiKoftaQty" min="1" value="1">
+                <button onclick="addToPlate('Malai Kofta Ravioli', 450, 'malaiKoftaQty')">Add to Plate</button>
+            </div>
+        </div>
+
+        <h3>Non-Vegetarian</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="images/butter-chicken-bao.jpg" alt="Butter Chicken Bao">
+                <p><strong>Butter Chicken Bao</strong> – Steamed bao with creamy butter chicken. ₹300</p>
+                <input type="number" id="butterChickenBaoQty" min="1" value="1">
+                <button onclick="addToPlate('Butter Chicken Bao', 300, 'butterChickenBaoQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/malabar-lobster.jpg" alt="Malabar Butter Lobster">
+                <p><strong>Malabar Butter Lobster</strong> – Fresh lobster in spiced coconut butter sauce. ₹600</p>
+                <input type="number" id="malabarLobsterQty" min="1" value="1">
+                <button onclick="addToPlate('Malabar Butter Lobster', 600, 'malabarLobsterQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/malabar-lobster.jpg" alt="Truffle Butter Chicken Risotto">
+                <p><strong>Truffle Butter Chicken Risotto</strong> – Creamy risotto infused with truffle oil, topped with classic butter. ₹550</p>
+                <input type="number" id="truffleRisottoQty" min="1" value="1">
+                <button onclick="addToPlate('Truffle Butter Chicken Risotto', 550, 'truffleRisottoQty')">Add to Plate</button>
+            </div>
+        </div>
+
+        <h3>Desserts</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="images/gulab-jamun-cheesecake.jpg" alt="Gulab Jamun Cheesecake">
+                <p><strong>Gulab Jamun Cheesecake</strong> – New York-style cheesecake infused with cardamom, topped with gulab jamun syrup. ₹300</p>
+                <input type="number" id="gulabCheesecakeQty" min="1" value="1">
+                <button onclick="addToPlate('Gulab Jamun Cheesecake', 300, 'gulabCheesecakeQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/chai-tiramisu.jpg" alt="Chai Tiramisu">
+                <p><strong>Chai Tiramisu</strong> – Classic tiramisu made with masala chai instead of coffee. ₹280</p>
+                <input type="number" id="chaiTiramisuQty" min="1" value="1">
+                <button onclick="addToPlate('Chai Tiramisu', 280, 'chaiTiramisuQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/rasmalai-tres-leches.jpg" alt="Rasmalai Tres Leches">
+                <p><strong>Rasmalai Tres Leches</strong> – A fusion of Bengali rasmalai and Latin American tres leches cake. ₹320</p>
+                <input type="number" id="rasmalaiTresLechesQty" min="1" value="1">
+                <button onclick="addToPlate('Rasmalai Tres Leches', 320, 'rasmalaiTresLechesQty')">Add to Plate</button>
+            </div>
+        </div>
+
+        <h3>Drinks & Cocktails</h3>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="images/turmeric-martini.jpg" alt="Turmeric Latte Martini">
+                <p><strong>Turmeric Latte Martini</strong> – A cocktail blending turmeric, vanilla vodka, and coconut milk. ₹350</p>
+                <input type="number" id="turmericMartiniQty" min="1" value="1">
+                <button onclick="addToPlate('Turmeric Latte Martini', 350, 'turmericMartiniQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/masala-whiskey.jpg" alt="Masala Whiskey Sour">
+                <p><strong>Masala Whiskey Sour</strong> – Classic whiskey sour infused with garam masala bitters. ₹400</p>
+                <input type="number" id="masalaWhiskeyQty" min="1" value="1">
+                <button onclick="addToPlate('Masala Whiskey Sour', 400, 'masalaWhiskeyQty')">Add to Plate</button>
+            </div>
+            <div class="menu-item">
+                <img src="images/mango-lassi-mojito.jpg" alt="Mango Lassi Mojito">
+                <p><strong>Mango Lassi Mojito</strong> – A refreshing twist on a mojito with mango lassi flavors. ₹320</p>
+                <input type="number" id="mangoMojitoQty" min="1" value="1">
+                <button onclick="addToPlate('Mango Lassi Mojito', 320,'mangoMojitoQty')">Add to Plate</button></div>
+
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <h2>Order Online</h2>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="phone" placeholder="Phone Number" required>
+            <textarea id="address" placeholder="Delivery Address" required></textarea>
+            <h2>My Plate</h2>
+            <ul id="plateList"></ul>
+            <button type="submit">Place Order</button>
+        </form>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservations" class="reservation-section">
+        <h2>Reserve a Table</h2>
+        <form>
+            <label>Name:</label>
+            <input type="text" required>
+            
+            <label>Email:</label>
+            <input type="email" required>
+            
+            <label>Date & Time:</label>
+            <input type="datetime-local" required>
+            
+            <label>Guests:</label>
+            <input type="number" min="1" required>
+            
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>📍 123 Spice Street, Culinary City, FL 45678</p>
+        <p>📞 +123 456 7890</p>
+        <p>📩 info@spiceroute.com</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Spice Route. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        let plateItems = [];
+
+        function addToPlate(item, price, qtyId) {
+            let qty = parseInt(document.getElementById(qtyId).value);
+            for (let i = 0; i < qty; i++){
+                plateItems.push({ name: item, price: price });
+            }
+            updatePlateList();
+         }
+        function removeFromPlate(index) {
+            plateItems.splice(index, 1);
+            updatePlateList();
+         }
+        function updatePlateList() {
+    const list = document.getElementById("plateList");
+    list.innerHTML = plateItems.map((item, index) => 
+        `<li class="plate-item">
+            <span>${item.name} - ₹${item.price}</span>
+            <button class="remove-button" onclick="removeFromPlate(${index})">❌</button>
+        </li>`
+    ).join("");
+}
+
+
+        document.getElementById('orderForm').addEventListener('submit', function(event) {
+           event.preventDefault();
+           if (plateItems.length === 0) {
+               alert('Your plate is empty. Please add items before placing an order.');
+                 return;
+           }
+           alert('Order placed!');
+           plateItems = []; 
+           updatePlateList();
+        });
+
+
+        document.getElementById('reservations').addEventListener('submit', function(event) {
+            event.preventDefault();
+            alert('Reservation confirmed!');
+            id='reservations';
+        });
+    </script>
+</body>
+</html>
